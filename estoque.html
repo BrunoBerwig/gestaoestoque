@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estoque Resumo</title>
+    <link rel="stylesheet" href="assets/css/estoque.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="app-header">
+            <h1>Gerenciador de Estoque</h1>
+            <button id="logout-button" class="logout-button">Sair</button>
+        </header>
+        
+        <nav class="app-nav">
+            <a href="dashboard.html" class="nav-link">
+                <i class="fas fa-plus-circle"></i> Lançamentos
+            </a>
+            <a href="estoque.html" class="nav-link active">
+                <i class="fas fa-box-open"></i> Estoque
+            </a>
+        </nav>
+
+        <main class="content">
+            <div class="card table-card">
+                <h2>Resumo por Produto</h2>
+                <div class="table-responsive">
+                    <table id="estoque-table">
+                        <thead>
+                            <tr>
+                                <th>Produto</th>
+                                <th>Entrada</th>
+                                <th>Saída</th>
+                                <th>Saldo</th>
+                                <th>Situação</th>
+                            </tr>
+                        </thead>
+                        <tbody id="estoque-body">
+                            </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="assets/js/estoque.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>

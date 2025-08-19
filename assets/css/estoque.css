@@ -1,0 +1,150 @@
+/* Estilos da página de Estoque com visual Dark e Roxo */
+:root {
+    --primary-color: #7f5af0;
+    --primary-hover: #6c53d6;
+    --background-color: #1a1a2e;
+    --card-bg-color: #2e2c43;
+    --text-color: #f1f1f1;
+    --light-text-color: #b0b0c0;
+    --border-color: #4a4a6b;
+    --shadow-color: rgba(0, 0, 0, 0.4);
+    --danger-color: #ff4757;
+    --danger-hover: #e53949;
+    --success-color: #00b894;
+    --warning-color: #f59e0b;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    padding: 2rem;
+    line-height: 1.6;
+    background: radial-gradient(circle, var(--background-color) 0%, #0d0d1e 100%);
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: transparent;
+}
+
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.app-header h1 {
+    color: var(--text-color);
+    font-size: 2rem;
+    margin: 0;
+}
+
+.logout-button {
+    background-color: var(--danger-color);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.logout-button:hover {
+    background-color: var(--danger-hover);
+}
+
+.app-nav {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+    background-color: var(--card-bg-color);
+    padding: 0.5rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px var(--shadow-color);
+}
+.nav-link {
+    text-decoration: none;
+    color: var(--light-text-color);
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    transition: background-color 0.3s, color 0.3s;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.nav-link:hover {
+    background-color: var(--border-color);
+    color: var(--text-color);
+}
+.nav-link.active {
+    background-color: var(--primary-color);
+    color: white;
+}
+.nav-link.active:hover {
+    background-color: var(--primary-hover);
+}
+
+.card {
+    background-color: var(--card-bg-color);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px var(--shadow-color);
+    margin-bottom: 2rem;
+    border: 1px solid var(--border-color);
+}
+.table-card h2 {
+    color: var(--text-color);
+    font-size: 1.5rem;
+    margin-top: 0;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 1rem;
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+#estoque-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+#estoque-table th, #estoque-table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+    background-color: var(--card-bg-color);
+}
+#estoque-table thead th {
+    background-color: var(--background-color);
+    color: var(--light-text-color);
+    font-weight: 600;
+    border-bottom: 1px solid var(--border-color);
+}
+#estoque-table tbody tr:hover td {
+    background-color: #3b3a53;
+}
+
+.situation-ok {
+    background-color: var(--success-color);
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 5px;
+    padding: 5px 10px;
+    display: inline-block;
+}
+.situation-buy {
+    background-color: var(--danger-color);
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 5px;
+    padding: 5px 10px;
+    display: inline-block;
+}
